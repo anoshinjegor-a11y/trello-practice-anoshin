@@ -1,0 +1,10 @@
+{
+  "OS": "Майкрософт Windows 11 Pro для рабочих станций",
+  "Version": "21H2",
+  "Build": "22000.2538",
+  "Architecture": "64-разрядная",
+  "CPU": "AMD Ryzen 7 3800X 8-Core Processor             ",
+  "Cores": 8,
+  "Threads": 16,
+  "RAM_GB": 15.95
+}
